@@ -330,3 +330,33 @@ button#submit-btn:disabled {
         transition: none !important;
     }
 }
+
+/* ==========================================================
+   Liquid glass (Chromium only)
+
+   liquid-glass.js adds data-liquid to an element once its SVG
+   refraction filter is ready, and sets backdrop-filter itself.
+   Other browsers never get the attribute, so they keep the
+   frosted glass above.
+   ========================================================== */
+
+.card[data-liquid] {
+    background: rgba(18, 22, 30, 0.22);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 34px;
+    box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.42),
+        0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.github-link[data-liquid] {
+    background: rgba(18, 22, 30, 0.18);
+    border-color: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 480px) {
+    .card[data-liquid] {
+        border-radius: 28px;
+    }
+   }
